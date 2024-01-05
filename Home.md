@@ -1,0 +1,3 @@
+Welcome to the Splot wiki!
+
+I'm not sure what we will use this for...
